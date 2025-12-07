@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/12/06 12:12:24.000.687,=C:\Users\AVA\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/12/07 12:29:20.000.761,=C:\Users\AVA\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/12/07 19:15:00.000.373,=C:\Users\AVA\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/12/07 19:22:28.000.829,C:\Users\AVA\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\AVA\Desktop\Delphi\PolygonVisualizer\PolygonVisualizer.pas</Transaction>
+    <Transaction>2025/12/07 19:22:28.000.829,C:\Users\AVA\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\AVA\Desktop\Delphi\PolygonVisualizer\PolygonVisualizer.dfm</Transaction>
+    <Transaction>2025/12/07 19:22:57.000.715,C:\Users\AVA\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\AVA\Desktop\Delphi\PolygonVisualizer\PolygonVisualizer1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
